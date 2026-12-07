@@ -1,31 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-us">
 	<head>
+		<meta charset="utf-8">
 		<title>nate314</title>
-		<script>
-function getURL(loc) {
-    const nate314 = "https://nate314.github.io";
-    if (loc.includes(nate314)) {
-	const len = nate314.length;
-	const sub = loc.substr(len, loc.length - len);
-	if (sub.length <= 1) {
-	    return nate314 + "/site/home"
-	}
-	else {
-	    return nate314 + "/site" + sub;
-	}
-    } else {
-	if (loc.includes('games.nathan')) {
-	    return 'https://nate314.github.io/react-games/';
-	}
-    }
-}
-location.href = getURL(location.href);
-		</script>
+		<meta name="robots" content="noindex">
+		<script src="/redirect.js"></script>
 	</head>
 	<body>
-		<h1>
-			Redirecting . . .
-		</h1>
+		<p>This address has moved to <a href="https://nathangawith.com/">nathangawith.com</a>.</p>
 	</body>
 </html>
