@@ -12,7 +12,8 @@ const cases = [
   ["/multiplayer-tabletop-games/", "https://multiplayer-tabletop-games.nathangawith.com/"],
   ["/simplegamerenders/tictactoe/", "https://simplegamerenders.nathangawith.com/tictactoe/"],
   ["/card-games/anything", "https://multiplayer-tabletop-games.nathangawith.com/"],
-  ["/EZPoll/", "https://nathangawith.com/"],
+  ["/EZPoll/", "https://ezpoll.nathangawith.com/"],
+  ["/EZPoll/some-session-guid", "https://ezpoll.nathangawith.com/some-session-guid"],
   ["/home", "https://nathangawith.com/home"],
 ];
 for (const [path, want] of cases) assert.strictEqual(target(path), want, path);

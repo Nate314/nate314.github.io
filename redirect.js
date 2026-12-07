@@ -7,10 +7,10 @@ const MOVED = { // path after /<repo> is kept
   "multiplayer-tabletop-games": "https://multiplayer-tabletop-games.nathangawith.com",
   "simplegamerenders": "https://simplegamerenders.nathangawith.com",
   "old-java-applications": "https://old-java-applications.nathangawith.com",
+  "ezpoll": "https://ezpoll.nathangawith.com",
 };
 const RETIRED = { // path is dropped
   "card-games": "https://multiplayer-tabletop-games.nathangawith.com/",
-  "ezpoll": "https://nathangawith.com/",
 };
 
 function target(path, search = "", hash = "") {
